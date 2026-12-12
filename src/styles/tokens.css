@@ -1,0 +1,96 @@
+:root {
+  /* Core ARIA Palette */
+  --burgundy-deep: #4a1726;
+  --wine-red: #651f32;
+  --dusty-rose: #d9a5a5;
+  --blush-pink: #f0d4d0;
+  --warm-cream: #f5e9da;
+  --parchment-light: #faf3ea;
+  --parchment-aged: #ead9c3;
+  --antique-gold: #c49a58;
+  --antique-gold-bright: #e3c485;
+  --dark-brown: #38221e;
+  --ink-muted: #6c4d45;
+
+  /* Typography */
+  --font-script: 'Great Vibes', cursive;
+  --font-editorial: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Montserrat', 'Inter', system-ui, sans-serif;
+  --font-handwriting: 'Caveat', cursive;
+
+  /* Shadows & Lighting */
+  --shadow-paper: 0 10px 30px -8px rgba(56, 34, 30, 0.22), 0 2px 6px rgba(56, 34, 30, 0.12);
+  --shadow-polaroid: 0 18px 40px -12px rgba(42, 22, 18, 0.34), 0 4px 10px rgba(42, 22, 18, 0.16);
+  --shadow-book: 0 36px 75px -16px rgba(32, 11, 16, 0.58), 0 16px 32px -12px rgba(56, 34, 30, 0.36);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--warm-cream);
+  color: var(--dark-brown);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--warm-cream);
+  color: var(--dark-brown);
+  overflow-x: clip;
+}
+
+/* Editorial Font Utility Classes */
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-handwriting {
+  font-family: var(--font-handwriting);
+}
+
+.font-sans-clean {
+  font-family: var(--font-sans);
+}
+
+/* Gold Foil Embossed Text */
+.gold-foil-text {
+  background: linear-gradient(
+    135deg,
+    #b68942 0%,
+    #f0d89d 28%,
+    #c49a58 52%,
+    #f6e3b3 74%,
+    #9f7331 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 1px rgba(24, 6, 10, 0.65));
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--warm-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(101, 31, 50, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--burgundy-deep);
+}
